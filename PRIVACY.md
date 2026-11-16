@@ -1,6 +1,6 @@
 # Privacy Policy - Raven Discord Bot
 
-**Last Updated:** November 8, 2026
+**Last Updated:** November 15, 2026
 **Effective Date:** January 31, 2026
 
 ## The Short Version
@@ -37,7 +37,7 @@ Which invite link you joined through and who created it (used for invite rewards
 
 ### 2.5 League of Legends
 
-If you link a Riot account: your Riot ID, PUUID and summoner ID, region, account level, and current and historical rank. From these we derive and store an estimated skill rating (MMR) and its history over time, plus an automated smurf-likelihood score with the signals that produced it. Tournament participation is stored too: registrations, teams, match results, bracket placement, and prize records.
+If you link a Riot account: your Riot ID, PUUID and summoner ID, region, account level, and current and historical rank. From these we derive and store an estimated skill rating (MMR) and its history over time, plus an automated smurf-likelihood score with the signals that produced it. Tournament participation is stored too: registrations and role picks, teams, match results, bracket placement, prize records, and any role guarantee staff give you, with the reason they gave.
 
 **Reputation and reports:** after tournament matches, other participants may rate your sportsmanship or file a misconduct report. Votes, reports, dropouts, and the reputation score derived from them are stored and visible to tournament staff. Your reputation tier, but not the score, can show on your profile and on stream, and clans can use it when deciding who joins.
 
@@ -61,7 +61,7 @@ When you join a server using the verification gate, the Bot records your join: w
 
 ### 2.8 Web Verification (only if the server enables it)
 
-Some servers require a short browser check (a Cloudflare Turnstile captcha) before access. When you complete that page, your IP address is processed **transiently** to derive and store:
+Some servers require a short browser check (a Cloudflare Turnstile captcha) before access, and may ask for it again before a tournament sign-up when the last one is more than six months old. When you complete that page, your IP address is processed **transiently** to derive and store:
 
 - a salted one-way hash of the IP, computed with HMAC-SHA-256 using a secret key held only by the operator (used solely to detect alternate accounts on that server; without the key it cannot be matched or reversed, and even with it the original IP cannot be recovered)
 - country-level location and your internet provider's name (via ip-api.com)
@@ -71,12 +71,16 @@ Some servers require a short browser check (a Cloudflare Turnstile captcha) befo
 The same page also reads a small amount of information from your browser and device, used only to recognise when two accounts verify from the same machine:
 
 - a rendering fingerprint (a test image drawn by your graphics hardware, stored only as a one-way hash) and your graphics card's model name
-- your screen resolution, CPU core count, memory size, and operating system name
-- your browser's timezone and language (compared against the country of your IP to detect VPN use)
+- your screen resolution and usable desktop area, CPU core count, memory size, and operating system name and version
+- your phone's model name, where the browser reports one
+- your browser's timezone and language list (compared against the country of your IP to detect VPN use)
+- which fonts from a fixed list are installed (a yes or no for each)
+- an audio fingerprint: a silent test tone is processed (nothing is played and the microphone is never used) and a number derived from the result is stored
+- whether the browser alters or hides these answers (for example by adding noise to the test image, or through an extension or automation tool); an altered answer is not used for matching, and the fact that it was altered is recorded
 - a random identifier stored in your browser, which you can remove at any time by clearing site data for the verification page
 - whether the device is a phone, tablet, or desktop computer
 
-We do **not** use audio fingerprinting, WebRTC address discovery, font enumeration, or any tracking that follows you to other websites. Nothing on this page is used for advertising, and none of it leaves the Bot.
+We do **not** use WebRTC address discovery or any tracking that follows you to other websites. Nothing on this page is used for advertising, and none of it leaves the Bot.
 
 The raw IP is never stored or logged, and this data is visible only to that server's moderators.
 
@@ -194,4 +198,4 @@ For any privacy question or request: contact the bot operator on Discord. We aim
 
 ---
 
-**Raven Discord Bot**. Privacy Policy effective January 31, 2026, last updated October 8, 2026.
+**Raven Discord Bot**. Privacy Policy effective January 31, 2026, last updated November 15, 2026.
