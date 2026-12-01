@@ -1,16 +1,16 @@
 # Terms of Service - Raven Discord Bot
 
-**Last Updated:** October 24, 2026
+**Last Updated:** December 1, 2026
 **Effective Date:** January 31, 2026
 
 ## The Short Version
 
 - Raven is a free community bot. Int Coins are play money with no real-world value and are never sold.
-- Tournaments are currently free to enter (or use Int Coins). The bot supports paid entry through Discord, but no paid tournaments are currently offered.
+- Tournaments are currently free to enter or use Int Coins. Plumes, a premium currency bought through Discord, will later pay for some entries and cosmetics. They have no cash value and can't be cashed out or transferred.
 - Some tournaments have prizes, including real ones such as gift cards or cash. Section 4.2 covers who gets them and how.
 - Tournament matches may be streamed and recorded, and your name and gameplay can appear in them.
 - Play fair: one account per person, no automation, no exploiting bugs.
-- We store the data needed to run the bot's features. Details live in the [Privacy Policy](https://raw.githubusercontent.com/Rexergamn/raven-bot-legal/main/PRIVACY.md), and you can ask for your data to be deleted.
+- We store the data needed to run the bot's features. Leaving the server deletes your game data after 30 days, and records needed for fair play, safety and money are kept. Details live in the [Privacy Policy](https://raw.githubusercontent.com/Rexergamn/raven-bot-legal/main/PRIVACY.md), and you can also ask for your data to be deleted.
 - The bot is a hobby project provided as is, with no uptime or data-preservation guarantees.
 
 The full terms below are what actually governs; this summary is just orientation.
@@ -30,7 +30,7 @@ By using Raven ("the Bot") you agree to these Terms of Service and to our [Priva
 - **Website**: pages at app.starling.gg where you sign in with Discord to run your clan, and where staff run tournaments and server settings.
 - **Media requests**: request movies and shows for the operator's private media server (restricted to authorized users).
 - **Server access and safety**: a new-member verification gate, an onboarding wizard, alt-account and bot screening, and moderation tools.
-- **Supporter subscription**: an optional paid subscription through Discord with cosmetic and convenience perks (see Section 6).
+- **Purchases**: Plumes, a premium currency, and an optional supporter subscription, both through Discord (see Section 6).
 
 Any feature can change or disappear at any time (see Section 9).
 
@@ -42,9 +42,11 @@ The Bot includes games of chance (slots, blackjack, coinflip, dice, poker, and o
 
 Some games are free to start and pay Int Coins as a reward, such as `/journey`. While a game is in beta, its rewards, rules and saved progress may be changed or reset.
 
-**Clan names.** A clan leader can rename their clan for an Int Coins fee, no more often than the server's rename cooldown, and not while the clan is in a tournament. Staff can lock a clan name or tag that breaks the rules or is too close to another clan's. A clan whose name is locked must pick a new one within the stated grace period, renames for free, and cannot enter tournaments until it does; if the grace period runs out, the clan gets a placeholder name until it picks one. Fees for a completed rename are not refunded.
+**Fees.** Int Coins spent on something, such as a clan rename, are not refunded once it is done. Staff can lock a clan name or tag that breaks the rules; that clan renames for free and cannot enter tournaments until it does.
 
-**Balances can shrink on their own.** To keep the economy from inflating, the Bot applies automatic deductions to large balances: a weekly wealth tax above a threshold, a daily surtax on the single largest balance, and an idle decay that drains balances left dormant for weeks at a time. Idle decay only applies after an extended period with no activity of any kind (commands, messages, voice, games, tournaments), and small balances are exempt from all three. A share of what these collect funds the weekly lottery jackpot. `/balance` shows the most recent deduction of each kind, and how long an account has been idle once it is at risk of decay. Thresholds and rates may be retuned as the economy changes.
+**Balances can shrink on their own.** Large balances pay a weekly wealth tax and the largest pays a daily surtax, and a balance left with no activity for weeks slowly decays. Small balances are exempt. `/balance` shows each deduction, and rates may change.
+
+**Leaving the server.** 30 days after you leave, your Int Coins, shop items and game progress are deleted, and any coins left go to the lottery jackpot. Rejoin before then and you keep everything.
 
 **Fair play.** You may not use alternate accounts to farm rewards, automate interactions with the Bot (self-bots, macros, scripts), exploit bugs for gain, or collude to transfer wealth around the rules. Violations can lead to balance resets, exclusion from features, or removal from the server. If you find a bug, report it to the operator instead of using it; that is appreciated and sometimes rewarded.
 
@@ -54,11 +56,9 @@ Some games are free to start and pay Int Coins as a reward, such as `/journey`. 
 
 Tournaments are free to enter or use Int Coins entry fees. When Int Coins entry fees are charged, 70% of collected fees go to the winners' prize pool and 30% is retained as a sink for the virtual economy.
 
-In clan tournaments, clans enter as pre-formed teams chosen by the clan's leader or officers, with no draft.
+**Plumes entry is not offered yet.** When it is, the tournament's announcement states the entry cost, the prizes and how they are split, and the event follows Riot Games' rules for community tournaments. Plumes paid for entry are refunded if the tournament is cancelled, if you drop out before teams are formed, or if your team is knocked out by a forfeit or disqualification that staff don't put on you. Otherwise they are not refunded.
 
-In hybrid tournaments, clans and solo players enter the same event. Clan teams take their places first; solo players are formed into teams for the places left, and solo players beyond those places become substitutes.
-
-**Paid entry is not currently offered.** The Bot contains a framework for paid tournament entry through Discord's payment system, but it is inactive and no tournament currently charges real money. If paid tournaments are ever offered, these additional terms will apply: entry fees are processed entirely by Discord; fees are refunded if the tournament is cancelled before it begins and are otherwise non-refundable; prize distribution and any fee split will be published with the specific tournament's announcement and will comply with Riot Games' third-party tournament policies.
+Tournament staff do not play in events they help run. A staff member who tries to sign up is turned away unless the bot owner allows it for that event.
 
 ### 4.2 Prizes
 
@@ -68,7 +68,7 @@ What a tournament awards is stated in its announcement, and a tournament awards 
 
 **Real-world prizes.** A tournament may offer gift cards or cash, paid for by the operator or a sponsor. These terms apply to them:
 
-- Entering a tournament with a real-world prize never costs real money. Entry is free or uses Int Coins, which cannot be bought.
+- Until Plumes entry opens, entering a tournament with a real-world prize never costs real money: entry is free or uses Int Coins, which cannot be bought.
 - A prize goes to the players on the placing team's final roster who played for that team in the tournament. Unless the announcement says otherwise, a team's prize is split evenly between those players.
 - Tournament staff may withhold or reclaim a prize for cheating, playing on someone else's account, multiple accounts, or any other breach of these Terms. Their decision is final (Section 4.5).
 - Gift-card codes are sent to winners by Discord direct message. For a cash prize, the Bot asks each winner by direct message for a payout method and username (for example a PayPal username), and the operator sends the payment by hand. The operator aims to pay within 30 days of the tournament ending. A winner who has not replied with payout details within 30 days of being asked may forfeit the prize.
@@ -78,13 +78,13 @@ What a tournament awards is stated in its announcement, and a tournament awards 
 
 ### 4.3 Format and Balancing
 
-Tournaments use a double-elimination bracket. When more teams register than the bracket size allows, a single-elimination Play-In round qualifies teams into the main bracket; Play-In losers are eliminated.
-
 In tournaments where players sign up alone, the Bot forms the teams. To keep matches fair, the Bot estimates each player's skill from their linked League of Legends account (rank, match history, account level) and balances teams with it. Automated checks also look for accounts whose displayed rank likely understates their real skill ("smurfs"); such accounts may be seeded higher or routed to tournament staff for manual review. These estimates are automated and imperfect, are applied at staff discretion, and are not accusations of wrongdoing.
+
+Each match has a planned start time, posted in the announcement channel once the bracket is made. The schedule is a plan, not a guarantee: times move later when games run long and organizers may move them either way. Teams must be ready in their lobby before the start time, and a team that is 5 minutes late to its most recent start time may forfeit the match at the organizers' decision.
 
 ### 4.4 Conduct and Reputation
 
-Play tournament matches on your own linked account, show up for your matches, and treat teammates and opponents decently. After matches, the Bot may ask participants to rate teammates and report misconduct; this feeds a reputation score that tournament staff use for seeding reviews, dispute decisions, and, in serious cases, exclusion from future tournaments. Deliberately abusing the reputation or report system (false reports, vote brigading) is itself a violation. Once teams are made you can drop out of your team at any time; it goes on your record, and counts more heavily the closer the tournament is to starting. A team that loses three players to dropouts is disqualified. Before the start, how active you are in your team's channels counts toward your reputation, and a player who stays quiet for days may be replaced by a substitute. A team that answers the icebreaker and spends time together in team voice earns a small Int Coins bonus.
+Play tournament matches on your own linked account, show up for your matches, and treat teammates and opponents decently. After matches, the Bot may ask participants to rate teammates and report misconduct; this feeds a reputation score that tournament staff use for seeding reviews, dispute decisions, and, in serious cases, exclusion from future tournaments. Deliberately abusing the reputation or report system (false reports, vote brigading) is itself a violation. Once teams are made you can drop out of your team at any time; it goes on your record, and counts more heavily the closer the tournament is to starting. A team that loses three players to dropouts is disqualified. Before the start, how active you are in your team's channels counts toward your reputation, and a player who stays quiet for days may be replaced by a substitute.
 
 ### 4.5 Disputes and Cancellation
 
@@ -96,15 +96,17 @@ Tournament matches may be livestreamed (for example on YouTube), recorded, and c
 
 ### 4.7 Riot Games
 
-The Bot's League of Legends features use the Riot Games API. Raven is not affiliated with, endorsed by, or sponsored by Riot Games, Inc. League of Legends and Riot Games are trademarks of Riot Games, Inc.
+The Bot's League of Legends features use the Riot Games API. Raven isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
 
 ## 5. Verification and Screening
 
-Servers may require new members to complete a short verification flow before getting access. As part of this, the Bot screens joins for signs of alternate accounts, bot accounts, and raids, and may hold an account for moderator review before granting access. Some servers additionally require a browser check (a captcha page); what that page processes is described in the Privacy Policy. Moderator decisions on held accounts are at the server staff's discretion.
+The server may require new members to complete a short verification flow before getting access. As part of this, the Bot screens joins for signs of alternate accounts, bot accounts, and raids, and may hold an account for moderator review before granting access. It may also require a browser check (a captcha page); what that page processes is described in the Privacy Policy. Moderators decide on held accounts.
 
-## 6. Supporter Subscription
+## 6. Plumes and Supporter Subscription
 
-An optional supporter subscription may be offered through Discord's built-in subscription system. Payments, billing, cancellation, and refunds are handled entirely by Discord under Discord's terms; the operator never sees your payment details. Perks (such as a supporter role or boosted daily rewards) are goodwill benefits, may change over time, and do not exempt supporters from these Terms. If the subscription is discontinued, Discord's refund policies govern any remaining paid period.
+**Plumes** are Raven's premium currency, bought through Discord. They can't be spent yet. Later they will pay for things like tournament entry and cosmetics, including items bought as gifts for other members. Plumes have no cash value: they can't be cashed out, sold, traded or moved to another account, and are never exchanged back for money. Payment, billing and refunds are handled by Discord under Discord's terms. If a purchase is refunded or charged back, the Plumes from it are taken back. If that leaves your balance below zero, you lose access to the server until it is paid back, and a second time bars you from Plumes and other paid features for good. Plumes you hold stay yours if you leave and come back.
+
+**Supporter subscription.** An optional supporter subscription may be offered through Discord's built-in subscription system. Payments, billing, cancellation, and refunds are handled entirely by Discord under Discord's terms; the operator never sees your payment details. Perks (such as a supporter role or boosted daily rewards) are goodwill benefits, may change over time, and do not exempt supporters from these Terms. If the subscription is discontinued, Discord's refund policies govern any remaining paid period.
 
 ## 7. Acceptable Use
 
@@ -121,7 +123,7 @@ Violations can result in loss of virtual currency, forfeiture of tournament stan
 
 ## 8. Your Data
 
-What the Bot collects, why, and how to get it deleted is covered in the [Privacy Policy](https://raw.githubusercontent.com/Rexergamn/raven-bot-legal/main/PRIVACY.md). In short: the Bot stores the gameplay and account data needed to run its features, does not sell it, and deletes your personal data on request (contact the operator on Discord).
+What the Bot collects, why, what is deleted and what is kept is covered in the [Privacy Policy](https://raw.githubusercontent.com/Rexergamn/raven-bot-legal/main/PRIVACY.md). In short: the Bot stores the gameplay and account data needed to run its features and does not sell it. Your game data is deleted 30 days after you leave the server, or within a month if you ask (contact@starling.gg). Fair play, safety and money records are kept, and the Privacy Policy lists them.
 
 ## 9. Availability and Changes to the Service
 
@@ -143,12 +145,12 @@ These Terms may be updated at any time; the "Last Updated" date at the top chang
 
 ## 13. General
 
-If part of these Terms is found unenforceable, the rest remains in effect. Failure to enforce a provision is not a waiver of it. These Terms are the entire agreement between you and the operator about the Bot and are governed by applicable local law.
+If part of these Terms is found unenforceable, the rest remains in effect. Failure to enforce a provision is not a waiver of it. These Terms are the entire agreement between you and the operator about the Bot and are governed by the laws of the United States and of the state where the operator lives.
 
 ## 14. Contact
 
-Questions, disputes, or data requests: contact the bot operator on Discord (DM the bot owner, or ask a server administrator to relay).
+Data requests: email contact@starling.gg. Questions or disputes: contact the bot operator on Discord (DM the bot owner, or ask a server administrator to relay).
 
 ---
 
-**Raven Discord Bot**. Terms of Service effective January 31, 2026, last updated October 8, 2026.
+**Raven Discord Bot**. Terms of Service effective January 31, 2026, last updated November 24, 2026.
